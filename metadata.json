@@ -1,0 +1,6 @@
+{
+  "name": "StorePulse — Store Rating Management System",
+  "description": "Role-based Store Rating Management System featuring System Administrator, Normal User, and Store Owner dashboards, dynamic SQL rating aggregation, and JWT authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
